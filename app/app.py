@@ -465,7 +465,7 @@ last_month = forecast_df["Order Month"].max()
 future_months = pd.date_range(
     start=last_month,
     periods=13,
-    freq="M"
+    freq="ME"
 )[1:]
 
 # =========================================================
